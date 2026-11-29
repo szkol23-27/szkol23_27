@@ -1,0 +1,33 @@
+<!-- templates/index.html -->
+{% extends "base.html" %}
+
+{% block tytul %}Strona glowna{% endblock %}
+
+{% block tresc %}
+        <h1>Moje zadania {{zadania|length}}</h1>
+
+        <table border="1" cellpadding="8">
+        <tr>
+            <th>#</th><th>Tytul</th><th>Opis</th>
+            <th>Wykonane</th><th>Data dodania</th><th>Akcje</th>
+        </tr>
+        {% for z in zadania %}
+        <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ z["tytul"] }}</td>
+            <td>{{ z["opis"] if z["opis"] else "-" }}</td>
+            <td>{{ "Tak" if z["wykonane"] else "Nie" }}</td>
+            <td>{{ z["data_dodania"].strftime("%d.%m.%Y %H:%M") }}</td>
+            <td>
+                <a href="/wykonane/{{ z['id'] }}" class="btn btn-primary btn-sm">[✓]</a>
+                <a href="/edytuj/{{ z['id'] }}" class="btn btn-primary btn-sm">[edytuj]</a>
+                <a href="/usun/{{ z['id'] }}" class="btn btn-primary btn-sm">[usuń]</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="/dodaj" class="btn btn-primary btn-sm">+ Dodaj nowe zadanie</a>
+
+{% endblock %}
+

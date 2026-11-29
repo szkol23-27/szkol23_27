@@ -1,0 +1,17 @@
+<!-- templates/slownik.html -->
+{% extends "base.html" %}
+
+{% block tytul %}Cennik{% endblock %}
+
+{% block tresc %}
+        <h1>{{ tytul }}</h1>
+
+
+        <ul>
+            {% for cena,produkt in ceny.items() %}
+                <li>{{ produkt }}. {{ cena }}</li>
+            {% endfor %}
+        </ul>
+
+
+{% endblock %}

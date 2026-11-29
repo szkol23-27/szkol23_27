@@ -1,0 +1,16 @@
+<!-- templates/lista.html -->
+{% extends "base.html" %}
+
+{% block tytul %}Lista produktow{% endblock %}
+
+{% block tresc %}
+        <h1>{{ tytul }}</h1>
+        <ul>
+            {% for produkt in produkty %}
+                <li>{{ loop.index }}. {{produkt}}</li>
+            {% endfor %}
+        </ul>
+
+        <p>Lacznie: {{ produkty|length}} produktow</p>
+
+{% endblock %}

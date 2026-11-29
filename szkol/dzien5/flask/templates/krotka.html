@@ -1,0 +1,16 @@
+<!-- templates/krotka.html -->
+{% extends "base.html" %}
+
+{% block tytul %}Kategorie{% endblock %}
+
+{% block tresc %}
+        <h1>{{ tytul }}</h1>
+
+
+        <ul>
+            {% for produkt in kategorie %}
+                <li>{{ loop.index }}. {{produkt}}</li>
+            {% endfor %}
+        </ul>
+
+{% endblock %}

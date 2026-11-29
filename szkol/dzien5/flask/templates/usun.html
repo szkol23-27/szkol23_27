@@ -1,0 +1,19 @@
+<!-- templates/usun.html -->
+{% extends "base.html" %}
+
+{% block tytul %}Usun{% endblock %}
+
+{% block tresc %}
+    <h1>Czy na pewno chcesz usunac to zadanie?</h1>
+    <p><strong>Tytul</strong> {{ zadanie['tytul'] }}</p>
+    <p><strong>Opis</strong> {{ zadanie["opis"] if zadanie["opis"] else "brak opisu" }}</p>
+    <p><strong>Dodano:</strong> {{ zadanie['data_dodania'].strftime("%d.%m.%Y %H:%M") }}</p>
+
+
+    <form method="post">
+        <button type="submit">Usun</button>
+        <a href="/" class="btn btn-danger">Anuluj</a>
+    </form>
+{% endblock %}
+
+
