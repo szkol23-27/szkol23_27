@@ -1,0 +1,5 @@
+id_zamowienia;data;imie;nazwisko;email;telefon;ulica;kod_pocztowy;miasto;produkt;kategoria;ilosc;cena_netto;vat;status;uwagi
+1001;2026-11-02;Anna;Nowak;anna.nowak@example.com;500100001;Dluga 5;00-001;Warszawa;Laptop;elektronika;1;3200.0;23;wyslane;
+1002;2026-11-03;Jan;Kowalski;jan.kowalski@example.com;500100002;Polna 2;30-001;Krakow;Mysz;elektronika;2;60.0;23;wyslane;prosze o fakture
+1003;2026-11-03;Ewa;Wisniewska;ewa.wisniewska@example.com;500100003;Morska 8;80-001;Gdansk;Kawa ziarnista;spozywcze;3;45.0;5;wyslane;
+1004;2026-11-05;Piotr;Zielinski;piotr.zielinski@example.com;500100004;Krotka 1;00-002;Warszawa;Monitor;elektronika;1;900.0;23;anulowane;klient zrezygnowal

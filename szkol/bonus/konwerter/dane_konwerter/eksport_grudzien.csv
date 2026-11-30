@@ -1,0 +1,4 @@
+id_zamowienia;data;imie;nazwisko;email;telefon;ulica;kod_pocztowy;miasto;produkt;kategoria;ilosc;cena_netto;vat;status;uwagi
+1016;2026-12-01;Kasia;Lewandowska;kasia.lewandowska@example.com;500100016;Lipowa 3;30-002;Krakow;Laptop;elektronika;1;3150.0;23;wyslane;
+1017;2026-12-02;Robert;Sikora;robert.sikora@example.com;500100017;Wiejska 12;50-001;Wroclaw;Monitor;elektronika;2;880.0;23;wyslane;na firme
+1018;2026-12-03;Tomasz;Wojcik;tomasz.wojcik@example.com;500100018;Zielona 9;60-001;Poznan;Kawa ziarnista;spozywcze;6;45.0;5;wyslane;
