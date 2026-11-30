@@ -1,0 +1,2 @@
+# --> https://www.youtube.com/watch?v=4qH-7w5LZsA&list=PLJVcjChYKnPcldzUsQBkac5QOjKIyP48a
+# Instalacja swojej własnej bazy do postgresa  lokalnie (do testowania)
